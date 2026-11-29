@@ -66,6 +66,7 @@ Detalhes em https://valbergregory.github.io/projetos-independentes/.
 - **SmartMap Educação** — inteligência territorial para a educação municipal; protótipo em desenvolvimento, concorrendo ao Programa Centelha. [smartmap-educacao.vercel.app](https://smartmap-educacao.vercel.app/)
 - **LiquidaJus** — liquidação de sentenças com memória de cálculo auditável; protótipo em desenvolvimento.
 - **PortaJus** — acesso à Justiça nos Juizados Especiais; protótipo em desenvolvimento.
+- **Radar de Oportunidades** — robô, site e newsletter de editais, bolsas, pós-graduação, eventos e vagas para a comunidade da UFAL Penedo; versão de testes. [Site](https://valbergregory.github.io/radar-oportunidades/) · [repositório](https://github.com/valbergregory/radar-oportunidades)
 
 ## Formação
 
@@ -105,5 +106,5 @@ The research repositories above hold code, data dictionaries and reproduction in
 manuscripts in progress, built on public official data. Full descriptions, in English, at
 https://valbergregory.github.io/en/research/.
 
-Independent projects (PataCidadã, SmartMap Educação, LiquidaJus, PortaJus) are the author's own
+Independent projects (PataCidadã, SmartMap Educação, LiquidaJus, PortaJus, Radar de Oportunidades) are the author's own
 initiatives and are not official systems of UFAL or TJAL: https://valbergregory.github.io/en/independent-projects/.
